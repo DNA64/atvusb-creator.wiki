@@ -1,1 +1,1 @@
-[wiki](https://dna64.github.io/atvusb-creator/)
+[wiki](https://github.com/DNA64/atvusb-creator/tree/wiki)
